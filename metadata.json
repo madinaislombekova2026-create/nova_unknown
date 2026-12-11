@@ -1,0 +1,6 @@
+{
+  "name": "NOVA//UNKNOWN",
+  "description": "Интерактивная научно-фантастическая игра THE LOST SIGNAL, где каждое решение меняет историю.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
